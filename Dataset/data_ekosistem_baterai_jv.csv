@@ -1,0 +1,10 @@
+Dataset Proyek Joint Venture (JV) Ekosistem Baterai Kendaraan Listrik Terintegrasi IBC-CBL,,,,,,,,
+,,,,,,,,
+jv_id,facility_name,company_involved,capacity,capacity_unit,sector,location,status,start_year
+JV 1,Proyek Pertambangan Nikel,PT Sumberdaya Arindo (SDA),"13,8",Million WMT,Hulu (Tambang),Halmahera Timur,groundbreaking,2025
+JV 2,Smelter Nikel RKEF,PT Feni Haltim (FHT),88,Thousand Ton,Hulu (Smelter),Halmahera Timur,groundbreaking,2025
+JV 3,Smelter Nikel HPAL,PT Nickel Cobalt Halmahera (HPAL JVCO),55,Thousand Ton MHP,Hulu (Smelter),Halmahera Timur,groundbreaking,2025
+JV 4,Proyek Material Baterai,IBC & CBL Consortium,30,Thousand Ton,Hilir (Komponen),Halmahera Timur,groundbreaking,2025
+JV 5 (Phase 1),Pabrik Sel Baterai Fase 1,PT Contemporary Amperex Technology Indonesia Battery (CATIB),"6,9",GWh/year,Hilir (Pabrik EV),Karawang,groundbreaking,2025
+JV 5 (Phase 2),Pabrik Sel Baterai Fase 2,PT Contemporary Amperex Technology Indonesia Battery (CATIB),"8,1",GWh/year,Hilir (Pabrik EV),Karawang,planned,2025
+JV 6,Proyek Daur Ulang Baterai,IBC & CBL Consortium,20,Thousand Ton Metal,Hilir (Recycling),Halmahera Timur,groundbreaking,2025

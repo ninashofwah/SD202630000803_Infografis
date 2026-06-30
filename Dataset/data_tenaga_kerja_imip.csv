@@ -1,0 +1,11 @@
+Dataset Ketenagakerjaan Kawasan Industri Hulu Nikel Berdasarkan Rilis Pers IMIP,,,,,,,
+,,,,,,,
+indicator_id,indicator_name,period,value,unit,data_level,source,notes
+IND_001,Tingkat Pengangguran Terbuka (TPT) Sulteng,Februari 2024,"3,15",Persen (%),Makro Regional,BPS Sulteng via IMIP,Basis data pembanding tahun sebelumnya
+IND_002,Tingkat Pengangguran Terbuka (TPT) Sulteng,Februari 2025,"3,02",Persen (%),Makro Regional,BPS Sulteng via IMIP,Sulteng menduduki posisi angka pengangguran terendah ketiga secara nasional
+IND_003,Total Jumlah Penganggur Sulteng,Februari 2024,"49,62",Ribu Orang,Makro Regional,BPS Sulteng via IMIP,Jumlah absolut penganggur tahun 2024
+IND_004,Total Jumlah Penganggur Sulteng,Februari 2025,"49,61",Ribu Orang,Makro Regional,BPS Sulteng via IMIP,Mengalami penurunan seiring masifnya hilirisasi hulu nikel
+IND_005,Serapan Tenaga Kerja Baru Sektor Industri Pengolahan,Y-o-Y (Feb 2024 - Feb 2025),"19,79",Ribu Orang,Sektor Pengaruh,BPS Sulteng (Sakernas),Andil besar penyerapan lapangan kerja baru di kawasan industri hulu
+IND_006,Serapan Tenaga Kerja Baru Sektor Pertanian,Y-o-Y (Feb 2024 - Feb 2025),"85,87",Ribu Orang,Sektor Pengaruh,BPS Sulteng (Sakernas),Sektor penyerap tenaga kerja terbesar secara persentase total (44.56%)
+IND_007,Serapan Tenaga Kerja Baru Sektor Pendidikan,Y-o-Y (Feb 2024 - Feb 2025),"15,78",Ribu Orang,Sektor Pengaruh,BPS Sulteng (Sakernas),Sektor pendukung peningkatan kapasitas SDM
+IND_008,Kapasitas Wawancara Calon Pekerja Harian IMIP,Rutin 2025,500,Orang/Hari (Maksimal),Mikro Korporasi,Pernyataan HR Head IMIP,Menunjukkan animo tinggi lulusan perguruan tinggi nasional ke IMIP

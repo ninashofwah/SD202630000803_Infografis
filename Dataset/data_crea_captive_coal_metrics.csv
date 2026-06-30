@@ -1,0 +1,14 @@
+"Dataset Metrik Tekno-Ekonomi, Proyeksi Ekspansi, dan Estimasi Eksternalitas 
+Dampak Kesehatan PLTU Captive Industri Berdasarkan Publikasi CREA",,,,,,
+,,,,,,
+metric_id,category,parameter_name,value,unit,geographic_scope,notes
+CREA_001,Kapasitas Daya,Pertumbuhan Kapasitas PLTU Total (Juli 2023 - Juli 2024),"7,2",GW,Nasional,Kenaikan kapasitas batubara total dalam setahun sebesar 15%
+CREA_002,Kapasitas Daya,Porsi Penambahan dari IPP (Independent Power Producers),"2,6",GW,Nasional,Pembangkit swasta yang menyuplai jaringan listrik nasional
+CREA_003,Kapasitas Daya,Porsi Penambahan dari Captive Industri,"4,5",GW,Nasional,"Pembangkit industri lepas-jaringan (off-grid), hampir dua kali lipat porsi grid nasional"
+CREA_004,Proyeksi Ekspansi,Proyeksi Tambahan Kapasitas Captive Baru (Hingga 2026),"11,04",GW,Nasional,"Mencakup unit dalam fase konstruksi, pra-izin, dan pengumuman rencana"
+CREA_005,Kapasitas Total,Total Kapasitas PLTU Captive Operasional Eksisting (132 Unit),"15,2",GW,Nasional,Menjadikan porsi captive mencapai hampir 40% dari total generasi batubara Indonesia
+CREA_006,Dampak Kesehatan,Estimasi Kematian Akibat Polusi Kompleks Nikel (Tahun 2030),5000,Jiwa/Tahun,"Sulteng, Sultra, Malut",Dihitung berdasarkan jalur pertumbuhan saat ini tanpa pengetatan standar emisi
+CREA_007,Dampak Finansial,Beban Ekonomi Akibat Polusi Kompleks Nikel (Tahun 2030),56,Triliun IDR,"Sulteng, Sultra, Malut","Setara dengan USD 3,42 miliar beban ekonomi riil akibat polusi peleburan nikel"
+CREA_008,Dampak Kesehatan (Skenario),Tambahan Kematian Jika PLTU Captive Diabaikan dari Target Fase-Out 2040,27000,Jiwa (Kumulatif),Nasional,Dampak kumulatif jika penghentian PLTU captive dikecualikan dari target nasional
+CREA_009,Dampak Finansial (Skenario),Kumulatif Beban Kesehatan Nasional Jika PLTU Captive Diabaikan,330,Triliun IDR,Nasional,Setara dengan USD 20 miliar beban kesehatan yang harus ditanggung publik
+CREA_010,Komparasi Biaya Energi,Selisih LCOE Energi Surya+Penyimpanan (Solar-Storage) vs Batubara (2025),"-0,01",USD per kWh,Nasional,Nilai negatif menunjukkan energi surya dengan pendanaan preferensial lebih murah dari batubara

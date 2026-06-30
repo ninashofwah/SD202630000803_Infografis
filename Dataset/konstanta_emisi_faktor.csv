@@ -1,0 +1,9 @@
+Tabel Referensi Konstanta Koefisien Emisi dan Parameter Teknis Hulu-Hilir Rantai Pasok,,,,
+,,,,
+parameter,value,unit,source,description
+faktor_emisi_pltu_captive,"1,01",kg_CO2_per_kWh,CREA Report (Feb 2026),Intensitas emisi karbon rata-rata pembangkit captive batubara
+konsumsi_batubara_per_kwh,"0,39",kg_batubara_per_kWh,CREA-GEM Methodology,Kebutuhan bahan bakar batubara untuk membangkitkan 1 kWh daya
+faktor_emisi_solar_industri,"2,68",kg_CO2_per_Liter,IPCC / ESDM Benchmark,Koefisien emisi pembakaran bahan bakar solar alat berat tambang
+rasio_bijih_limonite_lokal,"0,35",percentage_ratio,APNI Nickel Statistics,Proporsi rata-rata bijih kadar rendah untuk umpan HPAL
+rasio_bijih_saprolite_lokal,"0,65",percentage_ratio,APNI Nickel Statistics,Proporsi rata-rata bijih kadar tinggi untuk umpan RKEF
+faktor_emisi_proses_rkef,"2,5",ton_CO2_per_ton_nickel,APNI / Mineral Supply Chain,Estimasi jejak karbon langsung proses reduksi-peleburan nikel
